@@ -24,6 +24,6 @@ target_compile_definitions(${TARGET_NAME} PRIVATE
 
 The last step, is to actually tell mimic++ how to *use* this alternative backend.
 This usually requires to specialize the `mimicpp::util::source_location::backend_traits` type, but fortunately these specializations are already available as an optional header file.
-In this case, you just need to include the header `mimic++/compatibility/paweldac-source_location.hpp` before any other mimic++-header.
+In this case, you just need to include the header `mimic++_ext/compatibility/paweldac-source_location.hpp` before any other mimic++-header.
 
 And that's it.
